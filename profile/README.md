@@ -1,3 +1,5 @@
+[![Metust++](./metust.png)](https://github.com/MetustPlusPlus)
+
 # MetustPlusPlus
 
 **Rust-powered alternatives. Built for a more open, efficient, and dependable software ecosystem.**
